@@ -1,4 +1,4 @@
-.venv/
+.venv
 __pycache__/
 .pytest_cache/
 # The PDC steward key's secret, as release keys are kept in the pub* repos: never committed.
