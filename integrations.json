@@ -16,6 +16,13 @@
       "mode": "required"
     },
     {
+      "plugin": "github.repo-ops",
+      "paths": [
+        ".github/workflows/wheel.yml"
+      ],
+      "mode": "required"
+    },
+    {
       "plugin": "sonarcloud.scan",
       "paths": [
         ".github/workflows/ci.yml"
