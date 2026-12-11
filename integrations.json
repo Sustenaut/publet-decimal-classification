@@ -2,6 +2,13 @@
   "version": 2,
   "uses": [
     {
+      "plugin": "bitwarden.secrets",
+      "paths": [
+        "pubrules.json"
+      ],
+      "mode": "required"
+    },
+    {
       "plugin": "finto.terms",
       "paths": [
         "data/udc-summary/source.json"
@@ -12,6 +19,13 @@
       "plugin": "github.app-token",
       "paths": [
         ".github/workflows/ci.yml"
+      ],
+      "mode": "required"
+    },
+    {
+      "plugin": "github.repo-ops",
+      "paths": [
+        ".github/workflows/wheel.yml"
       ],
       "mode": "required"
     },
