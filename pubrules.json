@@ -2,7 +2,7 @@
   "kind": "utility",
   "ci": {
     "release": {
-      "pubrel": "0.9.5"
+      "pubrel": "0.10.0"
     }
   },
   "bin": "pdc",
